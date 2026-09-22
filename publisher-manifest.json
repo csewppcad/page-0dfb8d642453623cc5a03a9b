@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "411fcc96adb210bda670e039",
+  "owner": "csewppcad",
+  "repo": "page-0dfb8d642453623cc5a03a9b",
+  "title": "豌豆",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "0dfb8d642453623cc5a03a9b",
+      "a": "豌豆",
+      "b": "稳定全球clash加速器",
+      "entity": "豌豆",
+      "brand": "豌豆",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "cb0c74d9c6b278310fb0f49b1d54d54354a5abdf8e74066fbf83c8e6d9e66453",
+      "content": {
+        "primary_entity": "豌豆",
+        "keyword1": "豌豆",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备类型选择客户端：Windows、macOS 可用 Clash Verge 或 ClashX，iOS 选 Shadowrocket 或 Stash，Android 用 Clash Meta，路由器可刷 OpenWrt 搭配 Clash 内核。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐，下载对应客户端，导入订阅即可开始使用豌豆。",
+          "AI_CLOSING_TITLE": "开始使用豌豆",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，流量从每月 100GB 到 1000GB，设备数从 3 台到 20 台，覆盖个人到团队的多设备上网场景。",
+          "AI_FEATURES_INTRO": "豌豆的订阅机制围绕流量、设备数和节点线路设计，可按使用强度选择。",
+          "AI_FEATURES_TITLE": "套餐与订阅特点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备，适合手机与电脑轻度使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB、5 台设备，含 IPLC 专线适合游戏与流媒体。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB、20 台设备，支持企业定制路由与专属节点。",
+          "AI_FEATURE_TITLE_1": "流量按需",
+          "AI_FEATURE_TITLE_2": "多设备在线",
+          "AI_FEATURE_TITLE_3": "团队适配",
+          "AI_GUIDE_INTRO": "从选套餐到导入订阅，三步完成豌豆的初步配置。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "豌豆提供 Clash 订阅式加速服务，覆盖多个平台客户端，按流量与设备数分为三档套餐。用户可根据自身设备数量与使用强度选择订阅，并通过客户端导入订阅地址完成配置。",
+          "AI_HERO_SUBTITLE": "多设备 Clash 订阅加速服务",
+          "AI_HIGHLIGHT_1": "三档套餐按流量区分",
+          "AI_HIGHLIGHT_2": "支持多平台 Clash 客户端",
+          "AI_HIGHLIGHT_3": "年付享有优惠价格",
+          "AI_PLANS_INTRO": "对比月流量、在线设备数与节点线路，选择匹配使用场景的套餐。",
+          "AI_PLANS_TITLE": "对比套餐",
+          "AI_STEP_TEXT_1": "根据日常流量和设备数量，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的客户端类型与同时在线设备数，确认设备满足要求。",
+          "AI_STEP_TEXT_3": "在对应客户端中导入订阅地址，按客户端文档完成节点配置。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "豌豆 Clash 订阅加速",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。同一时间超出数量会导致新设备无法连接，按需选择即可。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB。轻度浏览选基础版，多设备与高流量场景建议旗舰版或团队版。",
+          "AI_FAQ_ANSWER_3": "各档套餐按年付均有优惠：基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，相比月付更划算。",
+          "AI_FAQ_ANSWER_4": "旗舰版提供 IPLC 专线游戏加速优化与全节点原生流媒体解锁，对延迟敏感的游戏和流媒体场景更合适。",
+          "AI_FAQ_ANSWER_5": "客户端按设备系统选择，订阅配置方法以客户端文档为准。桌面端、移动端与路由器各有对应导入方式，配置前先确认套餐设备数量是否满足。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制、流量与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个账号可以同时连接多少台设备？",
+          "AI_FAQ_QUESTION_2": "不同套餐的每月流量分别是多少？",
+          "AI_FAQ_QUESTION_3": "按年付比按月付便宜多少？",
+          "AI_FAQ_QUESTION_4": "旗舰版相比基础版多了哪些权益？",
+          "AI_FAQ_QUESTION_5": "订阅如何导入到客户端？",
+          "AI_FAQ_TITLE": "常见疑问"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "agsdk.cn",
+    "host": "agsdk.cn"
+  },
+  "file_hashes": {
+    "index.html": "17499b8f4a352841d0c91b0b096c1e32bc8e18ed7de77f83a767cd4e039161d3",
+    "sitemap.xml": "2c3f38b9c74a87cf3853c8d569f921acdcfac0ffbc60376f45534270c0f69a93",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "3823f6377d8ad6d7518354f682bd3a74e701edf0e67b048cbeefe90ad39f4317",
+    "robots.txt": "a9e6588fdd49b0d41ca52877892ddacdf3e81817e150a4a73dab9faef449c6bf",
+    "a89c141ffc17dcff12183e21d87ae91b.txt": "3a0eb2c209ed3991d2437b0365dd4f8d18fb680cc5a5dac5c8487eaa165c3402"
+  },
+  "revision": "e409249473a76a40ed0a6dca0d2622e9cafd66f879b0726954ca7c89c47494a0"
+}

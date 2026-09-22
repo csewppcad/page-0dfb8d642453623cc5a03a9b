@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://agsdk.cn/sitemap.xml
